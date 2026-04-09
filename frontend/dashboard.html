@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexoCine - Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contenedor">
+    <div class="encabezado">
+      <div>
+        <h1>NexoCine</h1>
+        <p id="bienvenida">Bienvenido</p>
+      </div>
+      <button onclick="logout()">Cerrar sesión</button>
+    </div>
+
+    <h2>Gestión de películas</h2>
+
+    <form id="peliculaForm">
+      <input type="hidden" id="peliculaId">
+      <input type="text" id="titulo" placeholder="Título de la película" required>
+      <input type="text" id="genero" placeholder="Género" required>
+      <button type="submit">Guardar película</button>
+    </form>
+
+    <p id="mensaje"></p>
+
+    <div class="barra-superior">
+      <input type="text" id="busqueda" placeholder="Buscar película por título o género">
+      <p id="contador">Total de películas: 0</p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Título</th>
+          <th>Género</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaPeliculas"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
